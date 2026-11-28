@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { font-feature-settings: 'tnum' 1; }
+  body { @apply bg-paper text-slate-800 antialiased; }
+  :focus-visible { @apply outline-none ring-2 ring-teal-600 ring-offset-2; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
